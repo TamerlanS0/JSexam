@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Exclusive Shop</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body class="bg-white text-gray-800">
+
+    <div class="w-full border-b bg-white">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <h1 class="text-2xl font-bold">Exclusive</h1>
+            <div class="flex items-center space-x-6">
+                <a href="basket.html" class="text-gray-800 hover:text-red-500 transition">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z"></path></svg>
+                </a>
+                <a href="login.html" class="text-gray-800 hover:text-red-500 transition">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14c-4.418 0-8 3.582-8 8h16c0-4.418-3.582-8-8-8z"></path></svg>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <section class="max-w-7xl mx-auto px-6 mt-10">
+        <h3 class="text-2xl font-bold mb-6">Browse By Category</h3>
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+            <div data-category="tech" class="category-btn border-2 border-gray-300 p-10 rounded-xl text-center cursor-pointer hover:border-red-500 hover:bg-red-500 hover:text-white transition group">
+                <img src="./phone.png" class="w-20 mx-auto mb-3 transition duration-300 group-hover:brightness-0 group-hover:invert" />
+                <p class="font-bold">Tech</p>
+            </div>
+            <div data-category="fashion" class="category-btn border-2 border-gray-300 p-10 rounded-xl text-center cursor-pointer hover:border-red-500 hover:bg-red-500 hover:text-white transition group">
+                <img src="./pc.png" class="w-20 mx-auto mb-3 transition duration-300 group-hover:brightness-0 group-hover:invert" />
+                <p class="font-bold">Fashion</p>
+            </div>
+            <div data-category="furniture" class="category-btn border-2 border-gray-300 p-10 rounded-xl text-center cursor-pointer hover:border-red-500 hover:bg-red-500 hover:text-white transition group">
+                <img src="./fr.png" class="w-20 mx-auto mb-3 transition duration-300 group-hover:brightness-0 group-hover:invert" />
+                <p class="font-bold">Furniture</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="max-w-7xl mx-auto px-6 mt-16">
+        <h3 class="text-2xl font-bold mb-6">Explore Our Products</h3>
+        <div id="products-container" class="grid grid-cols-2 md:grid-cols-4 gap-8"></div>
+    </section>
+    <footer class="bg-black text-gray-400 py-12 mt-20">
+        <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-10">
+            <div>
+                <h2 class="text-white text-2xl font-medium mb-6">Exclusive</h2>
+                <p class="text-xl mb-4">Subscribe</p>
+                <p class="mb-5">Get 10% off your first order</p>
+                <div class="relative max-w-xs">
+                </div>
+            </div>
+            <div>
+                <h3 class="text-white text-lg font-medium mb-6">Support</h3>
+                <p class="leading-7">
+                    111 Bijoy sarani, Dhaka,<br>
+                    DH 1515, Bangladesh.
+                </p>
+                <p class="mt-4">exclusive@gmail.com</p>
+                <p class="mt-2">+88015-88884-9999</p>
+            </div>
+            <div>
+                <h3 class="text-white text-lg font-medium mb-6">Account</h3>
+                <ul class="space-y-4">
+                    <li><a href="" class="hover:text-white">My Account</a></li>
+                    <li><a href="" class="hover:text-white">Login / Register</a></li>
+                    <li><a href="" class="hover:text-white">Basket</a></li>
+                </ul>
+            </div>
+            <div>
+                <h3 class="text-white text-lg font-medium mb-6">Quick Link</h3>
+                <ul class="space-y-4">
+                    <li><a href="" class="hover:text-white">Privacy Policy</a></li>
+                    <li><a href="" class="hover:text-white">Terms Of Use</a></li>
+                </ul>
+            </div>
+
+            <div class="">
+                <h3 class="text-white text-lg font-medium mb-6">Download App</h3>
+                <p class="text-sm text-gray-400 mb-6">Save $3 with App New User Only</p>
+
+                <div class="flex items-start gap-6">
+                    <div class="flex-shrink-0">
+                        <img src="https://api.qrserver.com/v1/create-qr-code/?size=100x100&data=https://exclusive.com/app" alt="" class="w-24 h-24">
+                    </div>
+                    <div class="space-y-5">
+                        <div class="space-y-3">
+                            <a href="">
+                                <img src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg" alt="" class="h-12 w-36 object-contain">
+                            </a>
+                            <a href="">
+                                <img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="" class="h-12 w-36 object-contain">
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

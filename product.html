@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Product Details | Exclusive Shop</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-white text-gray-800">
+    <div class="w-full border-b bg-white">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <h1 class="text-2xl font-bold">Exclusive</h1>
+            <div class="flex items-center space-x-6">
+                <a href="basket.html" class="text-gray-800 hover:text-red-500 transition">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z"></path></svg>
+                </a>
+                <a href="login.html" class="text-gray-800 hover:text-red-500 transition">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14c-4.418 0-8 3.582-8 8h16c0-4.418-3.582-8-8-8z"></path></svg>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <section class="max-w-7xl mx-auto px-6 mt-10 mb-20">
+        <div id="product-details-container" class="grid grid-cols-1 lg:grid-cols-2 gap-10">
+            <div class="flex flex-col md:flex-row gap-4">
+                <div id="thumbnail-gallery" class="flex md:flex-col space-x-2 md:space-x-0 md:space-y-4 overflow-x-auto md:overflow-hidden p-1">
+                    <div class="bg-white p-2 rounded-lg border-2 border-transparent product-thumbnail active">
+                        <img id="thumb-image" src="" alt="Thumbnail" class="w-16 h-16 object-contain cursor-pointer opacity-100" />
+                    </div>
+                </div>
+                <div class="flex-grow bg-white flex items-center justify-center p-8 rounded-lg">
+                    <img id="product-image" src="" alt="Main Product Image" class="max-h-[450px] w-auto" />
+                </div>
+            </div>
+            <div class="py-4">
+                <h2 id="product-name" class="text-3xl font-semibold mb-2"></h2>
+                <p id="product-price" class="text-2xl font-bold text-red-500 border-b pb-4 mb-4"></p>
+                <div class="flex items-center space-x-4 mb-8">
+                    <div class="flex border border-gray-400 rounded">
+                        <button id="qty-minus" class="px-4 py-2 text-xl border-r hover:bg-white">-</button>
+                        <input id="qty-input" type="number" min="1" value="1" readonly class="w-16 text-center focus:outline-none" />
+                        <button id="qty-plus" class="px-4 py-2 text-xl border-l hover:bg-white">+</button>
+                    </div>
+                    <button id="add-to-basket" class="bg-red-500 text-white px-8 py-3 rounded hover:bg-red-600 transition font-medium">Add to basket</button>
+                </div>
+                <div class="border border-gray-300 rounded divide-y divide-gray-300">
+                    <div class="p-4 flex items-start space-x-3">
+                        <svg class="w-6 h-6 text-gray-800 mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                        <div>
+                            <p class="font-medium">Free Delivery</p>
+                            <p class="text-sm">Enter your postal code for Delivery Availability</p>
+                        </div>
+                    </div>
+                    <div class="p-4 flex items-start space-x-3">
+                        <svg class="w-6 h-6 text-gray-800 mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path></svg>
+                        <div>
+                            <p class="font-medium">Return Delivery</p>
+                            <p class="text-sm">Free 30 Days Delivery. Details</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="max-w-7xl mx-auto px-6 mt-20">
+        <div class="flex justify-between items-center mb-6">
+            <div>
+                <p class="text-red-500 font-semibold">Related Items</p>
+            </div>
+        </div>
+        <div id="related-items-container" class="grid grid-cols-2 md:grid-cols-4 gap-6">
+        </div>
+    </section>
+
+    <footer class="bg-black text-gray-400 py-12 mt-20">
+        <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-10">
+
+            <div>
+                <h2 class="text-white text-2xl font-medium mb-6">Exclusive</h2>
+                <p class="text-xl mb-4">Subscribe</p>
+                <p class="mb-5">Get 10% off your first order</p>
+                <div class="relative max-w-xs">
+                </div>
+            </div>
+            <div>
+                <h3 class="text-white text-lg font-medium mb-6">Support</h3>
+                <p class="leading-7">
+                    111 Bijoy sarani, Dhaka,<br>
+                    DH 1515, Bangladesh.
+                </p>
+                <p class="mt-4">exclusive@gmail.com</p>
+                <p class="mt-2">+88015-88884-9999</p>
+            </div>
+
+            <div>
+                <h3 class="text-white text-lg font-medium mb-6">Account</h3>
+                <ul class="space-y-4">
+                    <li><a href="" class="hover:text-white">My Account</a></li>
+                    <li><a href="" class="hover:text-white">Login / Register</a></li>
+                    <li><a href="" class="hover:text-white">Basket</a></li>
+                </ul>
+            </div>
+            <div>
+                <h3 class="text-white text-lg font-medium mb-6">Quick Link</h3>
+                <ul class="space-y-4">
+                    <li><a href="" class="hover:text-white">Privacy Policy</a></li>
+                    <li><a href="" class="hover:text-white">Terms Of Use</a></li>
+                </ul>
+            </div>
+
+            <div class="">
+                <h3 class="text-white text-lg font-medium mb-6">Download App</h3>
+                <p class="text-sm text-gray-400 mb-6">Save $3 with App New User Only</p>
+
+                <div class="flex items-start gap-6">
+                    <div class="flex-shrink-0">
+                        <img src="https://api.qrserver.com/v1/create-qr-code/?size=100x100&data=https://exclusive.com/app" alt="" class="w-24 h-24">
+                    </div>
+
+                    <div class="space-y-5">
+                        <div class="space-y-3">
+                            <a href="">
+                                <img src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg" alt="" class="h-12 w-36 object-contain">
+                            </a>
+                            <a href="">
+                                <img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="" class="h-12 w-36 object-contain">
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
